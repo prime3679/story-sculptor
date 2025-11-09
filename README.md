@@ -2,9 +2,11 @@
 
 A beautiful AI writing tool that teaches storytelling craft while helping writers create novels and stories.
 
+[![GitHub](https://img.shields.io/badge/GitHub-story--sculptor-blue?style=for-the-badge&logo=github)](https://github.com/prime3679/story-sculptor)
 ![Story Sculptor](https://img.shields.io/badge/AI-Powered-purple?style=for-the-badge)
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/prime3679/story-sculptor)
 
 ## Features
 
@@ -50,7 +52,7 @@ Automatically track your story elements as you write:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/story-sculptor.git
+git clone https://github.com/prime3679/story-sculptor.git
 cd story-sculptor
 ```
 
@@ -106,17 +108,18 @@ This creates all necessary tables:
 
 ### Deploy to Vercel
 
-1. Push your code to GitHub
-2. Import your repository in Vercel
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/prime3679/story-sculptor)
+
+**Manual deployment:**
+1. Fork/clone the repository
+2. Import to Vercel
 3. Add environment variables:
    - `ANTHROPIC_API_KEY`
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
 4. Deploy!
 
-Alternatively, click this button:
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/story-sculptor)
+📖 See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment guides (Vercel, Netlify, Lovable, Railway)
 
 ## Project Structure
 
